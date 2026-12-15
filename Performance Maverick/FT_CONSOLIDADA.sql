@@ -43,7 +43,6 @@ SELECT
   sum(gasto_variable_ml_amt) as gasto_variable_ml_amt,
   sum(gasto_variable_usd_amt) as gasto_variable_usd_amt,
   sum(gasto_cliente_usd_amt) as gasto_cliente_usd_amt,
-
   sum(gasto_logistico_variable_ml_amt) as gasto_logistico_variable_ml_amt,
   sum(gasto_logistico_variable_usd_amt) as gasto_logistico_variable_usd_amt,
   sum(margen_absorbido_ml_amt) as margen_absorbido_ml_amt,
